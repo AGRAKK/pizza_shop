@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_menu">
+
+    <fragment
+        android:id="@+id/navigation_menu"
+        android:name="com.example.pizzashop.ui.menu.MenuFragment"
+        android:label="Меню"
+        tools:layout="@layout/fragment_menu" />
+    <fragment
+        android:id="@+id/navigation_cart"
+        android:name="com.example.pizzashop.ui.cart.CartFragment"
+        android:label="Корзина"
+        tools:layout="@layout/fragment_cart" />
+    <fragment
+        android:id="@+id/navigation_orders"
+        android:name="com.example.pizzashop.ui.orders.OrdersFragment"
+        android:label="Заказы"
+        tools:layout="@layout/fragment_orders" />
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.example.pizzashop.ui.checkout.CheckoutFragment"
+        android:label="Оформление заказа" />
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.pizzashop.ui.detail.DetailFragment"
+        android:label="О пицце"
+        tools:layout="@layout/fragment_detail" />
+    <fragment
+        android:id="@+id/orderDetailFragment"
+        android:name="com.example.pizzashop.ui.orders.OrderDetailFragment"
+        android:label="Детали заказа"
+        tools:layout="@layout/fragment_order_detail" />
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.pizzashop.ui.auth.LoginFragment"
+        android:label="Вход" />
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.pizzashop.ui.auth.RegisterFragment"
+        android:label="Регистрация" />
+
+</navigation>
